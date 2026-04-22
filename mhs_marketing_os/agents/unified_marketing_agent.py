@@ -23,12 +23,12 @@ class UnifiedMarketingAgent(BaseAgent):
         )
         system_prompt = self._system_prompt.replace("<<<BRAND_DNA>>>", brand_dna_json)
 
-        gen_template = self._load_prompt("generation")
-        user_message = (
-            gen_template
-            .replace("<<<USER_REQUEST>>>", envelope.user_request)
-            .replace("<<<CONTENT>>>", envelope.content)
-            .replace("<<<BRAND_DNA>>>", brand_dna_json)
+      user_message = f"""
+User request:
+{envelope.user_request}
+
+Create premium, non-generic marketing content.
+"""
         )
 
         # Temporary swap system prompt to inject the brand DNA
