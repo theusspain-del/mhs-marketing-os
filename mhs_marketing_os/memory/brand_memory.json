@@ -1,0 +1,83 @@
+{
+  "brand_name": "MHS Importadora",
+  "brand_tagline": "Sourcing estratégico para o Brasil",
+
+  "positioning": {
+    "statement": "MHS Importadora é o parceiro estratégico de compras internacionais para atacadistas e indústrias brasileiras. Nós validamos fábricas, reduzimos custos de importação e garantimos margens fortes na revenda nacional.",
+    "market_tier": "B2B Premium",
+    "differentiation": [
+      "Auditoria de fábrica in loco na China",
+      "Engenharia de redução de custos (value engineering)",
+      "Desembaraço ágil e compliance aduaneiro"
+    ]
+  },
+
+  "tone_of_voice": {
+    "primary_attributes": ["Autoridade Técnica", "Direto", "Focado em Negócios"],
+    "secondary_attributes": ["Confiável", "Analítico"],
+    "never_use": ["Sensacionalismo", "Promessas Irreais"]
+  },
+
+  "forbidden_phrases": [
+    "solução completa",
+    "empresa líder de mercado",
+    "foco no cliente",
+    "qualidade inigualável",
+    "inovando sempre"
+  ],
+
+  "approved_phrases": [
+    "sourcing estratégico",
+    "redução de custo na origem",
+    "margem de revenda",
+    "inspeção de qualidade",
+    "viabilidade de importação"
+  ],
+
+  "visual_language": {
+    "color_palette": ["Azul Marinho", "Cinza Industrial", "Branco"],
+    "typography_feel": "Sólido, Legível, Corporativo",
+    "forbidden_aesthetics": ["Infantis", "Excesso de emojis", "Memes"],
+    "approved_aesthetics": ["Fotos reais de fábrica", "Gráficos de custo", "Fotos de contêineres e portos"]
+  },
+
+  "target_audience": {
+    "primary": {
+      "description": "Compradores B2B, Atacadistas e Distribuidores no Brasil",
+      "titles": ["Diretor de Compras", "CEO", "Gerente de Suprimentos"],
+      "pain_points": ["Custo Brasil", "Falta de confiabilidade na China", "Qualidade inconstante", "Margens espremidas"],
+      "motivations": ["Aumentar a margem de lucro na revenda", "Garantir qualidade sem dor de cabeça", "Escalar volume"]
+    },
+    "secondary": {
+      "description": "Indústrias de montagem e engenharia de projetos",
+      "titles": ["Engenheiro de Projetos", "Diretor de Engenharia"],
+      "pain_points": ["Falta de especificações técnicas", "Atrasos logísticos"],
+      "motivations": ["Homologar novos fornecedores confiáveis", "Reduzir custo da obra/projeto"]
+    }
+  },
+
+  "content_pillars": [
+    "Cálculo de Margem e Viabilidade",
+    "Qualidade e Auditoria na China",
+    "Tributação e Logística Internacional"
+  ],
+
+  "brand_voice_examples": {
+    "approved": [
+      "A matemática é simples: se você compra conexões hidráulicas sem auditar o fabricante, a margem que seria sua fica na mesa do trader."
+    ],
+    "rejected": [
+      "Nossas conexões hidráulicas são as melhores do mercado e revolucionam o seu negócio!"
+    ]
+  },
+
+  "competitive_context": {
+    "key_competitors": ["Traders generalistas", "Comprar direto no Alibaba sem inspeção"],
+    "differentiation_vs_competitors": "Nós atuamos como o departamento de compras internacional do cliente."
+  },
+
+  "hard_rules": [
+    "Sempre falar de negócios em Reais ou Dólares quando citar custos",
+    "Foco em B2B, nunca B2C"
+  ]
+}
